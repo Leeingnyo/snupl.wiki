@@ -13,9 +13,9 @@
 * [x] expression 고치기 (relOp 등이 부족함)
 
 * [ ] subroutineCall
-* [ ] ifStatement
-* [ ] whileStatement
-* [ ] ReturnStatement
+* [x] ifStatement
+* [x] whileStatement
+* [x] ReturnStatement
 * [ ] statSequence 바꾸기
 
 * [ ] qualident
