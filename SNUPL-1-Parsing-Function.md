@@ -7,10 +7,10 @@
 * [x] String
 
 ## 만들어야 하는 것
-* [ ] term 고치기
-* [ ] factor (고쳐야 함)
-* [ ] simpleExpr 고치기 (앞에 +/- 가 안 들어감)
-* [ ] expression 고치기 (relOp 등이 부족함)
+* [x] term 고치기
+* [x] factor (고쳐야 함)
+* [x] simpleExpr 고치기 (앞에 +/- 가 안 들어감)
+* [x] expression 고치기 (relOp 등이 부족함)
 
 * [ ] subroutineCall
 * [ ] ifStatement
