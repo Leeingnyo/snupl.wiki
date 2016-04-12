@@ -20,8 +20,8 @@
 
 * [ ] qualident
 * [ ] Assign 고치기
-* [ ] varDeclaration, varDeclSequence, varDecl
-* [ ] subroutineDecl, procedureDecl, functionDecl, formalParam, subroutineBody
+* [x] varDeclaration, varDeclSequence, varDecl
+* [x] subroutineDecl, procedureDecl, functionDecl, formalParam, subroutineBody
 
-* [ ] module 고치기 (걍 보고 하셈)
+* [x] module 고치기 (걍 보고 하셈)
 * [ ] 보고서
