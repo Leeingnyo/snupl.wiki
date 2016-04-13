@@ -12,11 +12,11 @@
 * [x] simpleExpr 고치기 (앞에 +/- 가 안 들어감)
 * [x] expression 고치기 (relOp 등이 부족함)
 
-* [ ] subroutineCall
+* [x] subroutineCall
 * [x] ifStatement
 * [x] whileStatement
 * [x] ReturnStatement
-* [ ] statSequence 바꾸기
+* [x] statSequence 바꾸기
 
 * [x] qualident
 * [x] Assign 고치기
