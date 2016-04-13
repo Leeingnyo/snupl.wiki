@@ -18,8 +18,8 @@
 * [x] ReturnStatement
 * [ ] statSequence 바꾸기
 
-* [ ] qualident
-* [ ] Assign 고치기
+* [x] qualident
+* [x] Assign 고치기
 * [x] varDeclaration, varDeclSequence, varDecl
 * [x] subroutineDecl, procedureDecl, functionDecl, formalParam, subroutineBody
 
