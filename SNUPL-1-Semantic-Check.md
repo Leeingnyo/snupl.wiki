@@ -18,8 +18,8 @@ ASTNode 클래스 다이어그램에서 모든 leaf node에 해당되는 클래�
   * the number of procedure/function arguments
   * catch invalid constants
 * GetType은 밑의 클래스들만 구현하면 된다.
-  * [ ] CAstBinaryOp
-  * [ ] CAstUnaryOp
+  * [x] CAstBinaryOp
+  * [x] CAstUnaryOp
   * [ ] CAstSpecialOp
   * [ ] CAstArrayDesignator
   * [ ] CAstStringConstant.
@@ -30,16 +30,16 @@ ASTNode 클래스 다이어그램에서 모든 leaf node에 해당되는 클래�
 * [ ] CAstStringConstant
 * [ ] CAstDesignator
 * [ ] CAstArrayDesignator
-* [ ] CAstFunctionCall
-* [ ] CAstBinaryOp
+* [x] CAstFunctionCall
+* [x] CAstBinaryOp
 * [ ] CAstSpecialOp
-* [ ] CAstUnaryOp
-* [ ] CAstModule
-* [ ] CAstProcedure
-* [ ] CAstStatAssign
-* [ ] CAstStatCall
-* [ ] CAstStatIf
-* [ ] CAstStatReturn
-* [ ] CAstStatWhile
+* [x] CAstUnaryOp
+* [x] CAstModule
+* [x] CAstProcedure
+* [x] CAstStatAssign
+* [x] CAstStatCall
+* [x] CAstStatIf
+* [x] CAstStatReturn
+* [x] CAstStatWhile
 * [ ] CAstType
 
