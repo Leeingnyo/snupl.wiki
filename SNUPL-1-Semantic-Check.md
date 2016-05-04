@@ -41,5 +41,4 @@ ASTNode 클래스 다이어그램에서 모든 leaf node에 해당되는 클래�
 * [x] CAstStatIf
 * [x] CAstStatReturn
 * [x] CAstStatWhile
-* [ ] CAstType
 
