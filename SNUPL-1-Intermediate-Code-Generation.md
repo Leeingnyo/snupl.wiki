@@ -12,7 +12,8 @@ cb, next
 * [ ] CAstStatWhile
 
 ## Expression
-cb | cb, ltrue, lfalse
+cb | cb, ltrue, lfalse  
+ltrue, lfalse가 있는 이유는 && 나  || 같은 것이 short circuit evaluation 라서?
 * [ ] CAstFunctionCall
 * [ ] CAstBinaryOp
 * [ ] CAstSpecialOp
