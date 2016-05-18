@@ -1,7 +1,7 @@
 # Three Address Code 만들기
 ## Scope
 cb
-* [ ] CAstScope
+* [x] CAstScope
 
 ## Statement
 cb, next
