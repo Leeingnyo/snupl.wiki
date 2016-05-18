@@ -5,11 +5,11 @@ cb
 
 ## Statement
 cb, next
-* [ ] CAstStatAssign
-* [ ] CAstStatCall
-* [ ] CAstStatIf
-* [ ] CAstStatReturn
-* [ ] CAstStatWhile
+* [x] CAstStatAssign
+* [x] CAstStatCall
+* [x] CAstStatIf
+* [x] CAstStatReturn
+* [x] CAstStatWhile
 
 ## Expression
 cb | cb, ltrue, lfalse  
