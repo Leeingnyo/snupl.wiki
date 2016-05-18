@@ -1,4 +1,4 @@
-# Tree Address Code 만들기
+# Three Address Code 만들기
 ## Scope
 cb
 * [ ] CAstScope
