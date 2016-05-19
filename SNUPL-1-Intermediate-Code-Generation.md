@@ -14,12 +14,12 @@ cb, next
 ## Expression
 cb | cb, ltrue, lfalse  
 ltrue, lfalse가 있는 이유는 && 나  || 같은 것이 short circuit evaluation 라서?
-* [ ] CAstFunctionCall
+* [x] CAstFunctionCall
 * [x] CAstBinaryOp
 * [x] CAstSpecialOp
 * [x] CAstUnaryOp
-* [ ] CAstConstant
-* [ ] CAstDesignator
-* [ ] CAstArrayDesignator
-* [ ] CAstStringConstant
+* [x] CAstConstant
+* [x] CAstDesignator
+* [x] CAstArrayDesignator
+* [x] CAstStringConstant
 
